@@ -1,0 +1,38 @@
+$(function () {
+	//Date picker
+	$('#spouse_bdate').datepicker({
+		format: 'dd.mm.yyyy',	
+		autoclose: true,
+		orientation: "bottom auto"
+	})	
+	
+	$('#idIsheBaslTarix').datepicker({
+		format: 'dd.mm.yyyy',	
+		autoclose: true,
+		orientation: "bottom auto"
+	})
+	
+    $('#datepicker1').datepicker({
+		format: 'dd/mm/yyyy',	
+        autoclose: true,
+		orientation: "bottom auto"
+    })
+	
+	$('#datepicker2').datepicker({
+		format: 'dd/mm/yyyy',	
+        autoclose: true,
+		orientation: "bottom auto"
+    })
+
+	/*$('#arayish_date').datepicker({
+		format: 'dd.mm.yyyy',
+		autoclose: true,
+		orientation: "bottom auto"
+	})*/
+
+	$('#dogum_doc_date').datepicker({
+		format: 'dd.mm.yyyy',
+		autoclose: true,
+		orientation: "bottom auto"
+	})
+})
